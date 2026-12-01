@@ -1,0 +1,637 @@
+[
+  {
+    "reg": "australia",
+    "year": 2019,
+    "month": 11
+  },
+  {
+    "reg": "australia",
+    "year": 2019,
+    "month": 12
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 1
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 2
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 3
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 4
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 5
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 6
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 7
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 8
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 9
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 10
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 11
+  },
+  {
+    "reg": "australia",
+    "year": 2020,
+    "month": 12
+  },
+  {
+    "reg": "australia",
+    "year": 2021,
+    "month": 1
+  },
+  {
+    "reg": "australia",
+    "year": 2021,
+    "month": 6
+  },
+  {
+    "reg": "australia",
+    "year": 2021,
+    "month": 7
+  },
+  {
+    "reg": "australia",
+    "year": 2021,
+    "month": 10
+  },
+  {
+    "reg": "australia",
+    "year": 2022,
+    "month": 1
+  },
+  {
+    "reg": "australia",
+    "year": 2022,
+    "month": 2
+  },
+  {
+    "reg": "australia",
+    "year": 2022,
+    "month": 3
+  },
+  {
+    "reg": "australia",
+    "year": 2022,
+    "month": 4
+  },
+  {
+    "reg": "australia",
+    "year": 2023,
+    "month": 1
+  },
+  {
+    "reg": "australia",
+    "year": 2023,
+    "month": 2
+  },
+  {
+    "reg": "australia",
+    "year": 2023,
+    "month": 3
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 3
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 4
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 7
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 8
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 9
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 10
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 11
+  },
+  {
+    "reg": "congo",
+    "year": 2006,
+    "month": 12
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 1
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 2
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 3
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 4
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 7
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 8
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 9
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 10
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 11
+  },
+  {
+    "reg": "congo",
+    "year": 2007,
+    "month": 12
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 1
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 2
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 3
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 4
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 7
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 8
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 9
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 10
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 11
+  },
+  {
+    "reg": "congo",
+    "year": 2008,
+    "month": 12
+  },
+  {
+    "reg": "congo",
+    "year": 2009,
+    "month": 1
+  },
+  {
+    "reg": "congo",
+    "year": 2009,
+    "month": 2
+  },
+  {
+    "reg": "congo",
+    "year": 2009,
+    "month": 3
+  },
+  {
+    "reg": "congo",
+    "year": 2009,
+    "month": 4
+  },
+  {
+    "reg": "congo",
+    "year": 2009,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2009,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2011,
+    "month": 4
+  },
+  {
+    "reg": "congo",
+    "year": 2011,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2011,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2011,
+    "month": 7
+  },
+  {
+    "reg": "congo",
+    "year": 2013,
+    "month": 4
+  },
+  {
+    "reg": "congo",
+    "year": 2013,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2013,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2013,
+    "month": 7
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 1
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 2
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 3
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 4
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 8
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 9
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 10
+  },
+  {
+    "reg": "congo",
+    "year": 2014,
+    "month": 11
+  },
+  {
+    "reg": "congo",
+    "year": 2015,
+    "month": 1
+  },
+  {
+    "reg": "congo",
+    "year": 2015,
+    "month": 2
+  },
+  {
+    "reg": "congo",
+    "year": 2015,
+    "month": 3
+  },
+  {
+    "reg": "congo",
+    "year": 2015,
+    "month": 7
+  },
+  {
+    "reg": "congo",
+    "year": 2015,
+    "month": 11
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 1
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 2
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 4
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 7
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 8
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 10
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 11
+  },
+  {
+    "reg": "congo",
+    "year": 2016,
+    "month": 12
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 1
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 2
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 3
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 7
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 8
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 9
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 10
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 11
+  },
+  {
+    "reg": "congo",
+    "year": 2017,
+    "month": 12
+  },
+  {
+    "reg": "congo",
+    "year": 2018,
+    "month": 1
+  },
+  {
+    "reg": "congo",
+    "year": 2018,
+    "month": 2
+  },
+  {
+    "reg": "congo",
+    "year": 2018,
+    "month": 3
+  },
+  {
+    "reg": "congo",
+    "year": 2018,
+    "month": 4
+  },
+  {
+    "reg": "congo",
+    "year": 2018,
+    "month": 5
+  },
+  {
+    "reg": "congo",
+    "year": 2018,
+    "month": 6
+  },
+  {
+    "reg": "congo",
+    "year": 2018,
+    "month": 7
+  },
+  {
+    "reg": "congo",
+    "year": 2018,
+    "month": 11
+  },
+  {
+    "reg": "california",
+    "year": 2012,
+    "month": 9
+  },
+  {
+    "reg": "california",
+    "year": 2012,
+    "month": 10
+  },
+  {
+    "reg": "california",
+    "year": 2014,
+    "month": 12
+  },
+  {
+    "reg": "california",
+    "year": 2015,
+    "month": 8
+  },
+  {
+    "reg": "california",
+    "year": 2015,
+    "month": 9
+  },
+  {
+    "reg": "california",
+    "year": 2015,
+    "month": 10
+  },
+  {
+    "reg": "california",
+    "year": 2015,
+    "month": 11
+  },
+  {
+    "reg": "california",
+    "year": 2015,
+    "month": 12
+  },
+  {
+    "reg": "california",
+    "year": 2021,
+    "month": 3
+  },
+  {
+    "reg": "california",
+    "year": 2024,
+    "month": 4
+  }
+]
